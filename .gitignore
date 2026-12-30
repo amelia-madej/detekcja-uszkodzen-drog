@@ -1,0 +1,9 @@
+praca/
+*.zip
+*.pt
+*.cache
+predykcje_val.json
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
