@@ -28,7 +28,7 @@ Zbiór (1,48 GB) i wagi modeli nie są częścią repozytorium.
 ## Przygotowanie danych
 
 1. Wejdź na [stronę zbioru](https://data.mendeley.com/datasets/snyyfknw56/1), kliknij plik **CoGRCDD.zip**, a potem **Download file**. Nie używaj „Download All”.
-2. Nie rozpakowuj pliku. Notatnik zrobi to sam i sprawdzi, czy plik jest kompletny.
+2. Nie rozpakowuj pliku. Notatnik zrobi to sam.
 
 Oba notatniki korzystają z folderu `projekt_drogi`:
 
@@ -68,7 +68,7 @@ jupyter lab
 - Utwórz w folderze repozytorium katalog `projekt_drogi` i skopiuj do niego `CoGRCDD.zip`.
 - Uruchom `jupyter lab` z folderu repozytorium. Dane robocze trafią do katalogu `praca`.
 - **Windows:** ścieżka do folderu nie może zawierać polskich znaków, bo OpenCV nie wczyta wtedy zdjęć.
-- **Za mało pamięci GPU:** zmniejsz `BATCH` w notatniku 01 albo `batch` w notatniku 02.
+- **Za mało pamięci GPU:** zmniejsz `batch`: w notatniku 01 w funkcjach `train` i `evaluate`, w notatniku 02 w `CFG`.
 
 ## Wykrywanie na własnym zdjęciu
 
