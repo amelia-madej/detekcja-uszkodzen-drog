@@ -1,0 +1,10 @@
+torch
+torchvision
+ultralytics>=8.4
+pycocotools
+opencv-python
+numpy
+pandas
+matplotlib
+pyyaml
+jupyterlab
