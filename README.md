@@ -2,7 +2,7 @@
 
 Porównanie detektorów **YOLO11**, **Faster R-CNN** i **SSD** w wykrywaniu uszkodzeń nawierzchni na zdjęciach z kamery samochodowej. Projekt z przedmiotu *Sieci neuronowe i uczenie głębokie*.
 
-**Autorki:** _do uzupełnienia_
+**Autorki:** Amelia Madej, Justyna Sarkowicz, Weronika Duda
 
 ## Dane
 
